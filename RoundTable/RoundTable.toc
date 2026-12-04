@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: RoundTable
+## Notes: Raid loot and Need credit ledger
+## Version: 0.1.0
+## SavedVariablesPerCharacter: RoundTableDB
+Ledger.lua
+Core.lua
